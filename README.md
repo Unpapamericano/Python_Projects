@@ -1,4 +1,16 @@
-# Welcome to Remix!
+# Python Projects
+
+A collection of small applications and exercises covering budgets, calendars, contract expiry, and arithmetic formatting.
+
+Choose a project guide below. The Remix instructions further down apply to the web portion of the repository.
+
+## Start here
+
+- [README_BUDGET_TRACKER.md](README_BUDGET_TRACKER.md)
+- [README_CALENDAR.md](README_CALENDAR.md)
+- [README_IDENTIFY_EXPIRING_CONTRACTS.md](README_IDENTIFY_EXPIRING_CONTRACTS.md)
+- [arithmetic_arranger.py](arithmetic_arranger.py)
+
 
 - 📖 [Remix docs](https://remix.run/docs)
 
